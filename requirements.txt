@@ -1,0 +1,29 @@
+# FastAPI + SQLAlchemy バックエンド依存関係
+# 最小限の構成でシンプルに
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Database
+sqlalchemy==2.0.23
+pymysql==1.1.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Environment & Configuration
+python-dotenv==1.0.0
+pydantic-settings==2.0.3
+
+# Data Validation
+pydantic==2.5.0
+
+# CORS
+python-multipart==0.0.6
+
+# Optional: Development tools (コメントアウト状態)
+# pytest==7.4.3
+# pytest-asyncio==0.21.1
+# httpx==0.25.2
